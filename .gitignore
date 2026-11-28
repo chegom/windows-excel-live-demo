@@ -4,3 +4,4 @@ output/
 template.xlsx
 *.xlsm
 .venv/
+.serena/

@@ -10,13 +10,17 @@
 
 ## 5분 실행
 
-PowerShell에서 이 저장소 폴더로 이동한 뒤:
+PowerShell에서 저장소를 내려받은 뒤:
 
 ```powershell
+git clone https://github.com/chegom/windows-excel-live-demo.git
+cd windows-excel-live-demo
 py -3 -m pip install -r requirements.txt
 py -3 demo.py --dry-run
 py -3 demo.py
 ```
+
+Git이 없다면 GitHub 페이지에서 **Code → Download ZIP**으로 받아 압축을 풀고, PowerShell에서 해당 폴더로 이동하세요.
 
 마지막 명령은 Excel을 열어 셀을 0.7초 간격으로 채우고 `output/demo_result.xlsx`로 저장합니다. `run_windows.bat`을 더블클릭해도 마지막 명령을 실행할 수 있습니다. CSV의 `값` 열을 바꾼 뒤 다시 실행하면 다른 결과를 볼 수 있습니다.
 

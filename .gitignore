@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 output/
+samples/
 template.xlsx
 *.xlsm
 .venv/
